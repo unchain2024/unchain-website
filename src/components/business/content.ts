@@ -16,18 +16,16 @@
 export const hero = {
   ja: {
     heading: "事業紹介",
-    body: "AIが人に寄り添うとき、組織も個人も、本当に成し遂げたいことをUNCHAINできる。私たちは、プロダクト（NEURON、Pulse）と伴走支援（AI Native Advisor）の両輪で、組織のAI活用を支えます。",
+    body: "AIが人に寄り添うとき、組織も個人も、本当に成し遂げたいことをUNCHAINできる。私たちは、プロダクト（NEURON）と伴走支援（AI Native Advisor）の両輪で、組織のAI活用を支えます。",
     links: [
       { label: "Neuron", href: "#neuron" },
-      { label: "Pulse", href: "#pulse" },
     ],
   },
   en: {
     heading: "Our business",
-    body: "When AI stands beside people, organisations and individuals can unchain what they truly set out to achieve. We support AI adoption on two fronts: our products (NEURON and Pulse) and hands-on guidance (AI Native Advisor).",
+    body: "When AI stands beside people, organisations and individuals can unchain what they truly set out to achieve. We support AI adoption on two fronts: our product (NEURON) and hands-on guidance (AI Native Advisor).",
     links: [
       { label: "Neuron", href: "#neuron" },
-      { label: "Pulse", href: "#pulse" },
     ],
   },
 } as const;
@@ -37,7 +35,7 @@ export const neuron = {
     index: "01",
     lead: "組織の文脈を理解し、意思決定を資産へ変えるAI。",
     body: "チャットや会議、ドキュメントに散在する情報をつなぎ、組織の文脈を理解。時間とともに失われる意思決定の背景を、誰もが活用できる知識資産として残します。",
-    cta: { label: "サービスサイト", href: "https://the-neuron.com/ja" },
+    cta: { label: "サービスサイト", href: "https://pulse.co.jp" },
     photoAlt: "ノートPCに表示されたNEURONのダッシュボード",
     features: {
       eyebrow: "WHAT NEURON DOES",
@@ -54,14 +52,14 @@ export const neuron = {
       eyebrow: "AI-DRIVEN ONTOLOGY",
       heading: ["言葉と言葉をつな", "ぎ、組織の文脈を理", "解する。"],
       body: "会話・ドキュメント・タスクから「誰が・何を・なぜ決定したのか」を読み解く、組織の意味の地図。情報を保存するだけでなく、関係性まで理解します。",
-      cta: { label: "仕組みを詳しく見る", href: "https://the-neuron.com/ja/ai-driven-ontology" },
+      cta: { label: "仕組みを詳しく見る", href: "https://pulse.co.jp" },
     },
   },
   en: {
     index: "01",
     lead: "An AI that understands your organisation's context and turns decisions into assets.",
     body: "It connects the information scattered across chats, meetings and documents to understand your organisation's context, and keeps the reasoning behind decisions — normally lost over time — as knowledge anyone can use.",
-    cta: { label: "Visit the product site", href: "https://the-neuron.com/ja" },
+    cta: { label: "Visit the product site", href: "https://pulse.co.jp" },
     photoAlt: "The NEURON dashboard shown on a laptop",
     features: {
       eyebrow: "WHAT NEURON DOES",
@@ -78,15 +76,16 @@ export const neuron = {
       eyebrow: "AI-DRIVEN ONTOLOGY",
       heading: ["Link meaning to", "meaning, and read", "the organisation."],
       body: "A map of what your organisation means, read out of conversations, documents and tasks — who decided what, and why. It does not just store information, it understands the relationships.",
-      cta: { label: "See how it works", href: "https://the-neuron.com/en/ai-driven-ontology" },
+      cta: { label: "See how it works", href: "https://pulse.co.jp" },
     },
   },
 } as const;
 
 /**
  * Every word inside the ontology figure. The export outlines these to paths in
- * English only; the Japanese set is the localised diagram Neuron publishes at
- * the-neuron.com/ja/ai-driven-ontology.
+ * English only; the Japanese set is the localised diagram Neuron published at
+ * the-neuron.com/ja/ai-driven-ontology (that page has no counterpart on pulse.co.jp,
+ * so the ontology CTA links to the site root).
  *
  * Because the two sets have very different measures, the figure's pills size to
  * their content and are anchored on the centre the design drew them on rather than
@@ -142,6 +141,10 @@ export const ontologyLabels = {
 } as const;
 
 /**
+ * ARCHIVED — read only by `PulseSection`, which is no longer rendered. Pulse is being
+ * merged into Neuron, so the site presents Neuron alone and Neuron's own links now go
+ * to pulse.co.jp. Kept so the section can be restored.
+ *
  * Pulse — copy drawn from pulse.co.jp (en and ja), condensed to the measure the
  * Neuron and Advisor blocks set. The product site's Japanese pages live under `/ja`.
  */

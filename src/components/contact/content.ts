@@ -125,7 +125,7 @@ export const success = {
     ] as readonly Deck[],
     nextPrompt: "NEURONの実際の動きもご覧いただけます。",
     nextLabel: "NEURONを見る",
-    nextHref: "https://the-neuron.com/ja",
+    nextHref: "https://pulse.co.jp",
   },
   en: {
     heading: "Message sent.",
@@ -137,7 +137,7 @@ export const success = {
     ] as readonly Deck[],
     nextPrompt: "Want to see NEURON in action?",
     nextLabel: "Explore NEURON",
-    nextHref: "https://the-neuron.com/ja",
+    nextHref: "https://pulse.co.jp",
   },
 } as const;
 

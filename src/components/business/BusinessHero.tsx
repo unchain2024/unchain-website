@@ -45,8 +45,9 @@ const BusinessHero = () => {
             {t.body}
           </p>
 
-          {/* The export draws these two as content-width pills that wrap together on
-              one row — 131 and 196 across the 345px measure. */}
+          {/* The export draws two content-width pills that wrap together on one row —
+              131 and 196 across the 345px measure. Only Neuron's is left now that the
+              Advisor and Pulse sections are archived. */}
           <div className="mt-9 flex flex-wrap items-center gap-4 lg:mt-10">
             {t.links.map((link) => (
               <a

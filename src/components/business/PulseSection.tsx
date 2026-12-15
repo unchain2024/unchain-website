@@ -12,7 +12,12 @@ import {
 import pulseShot from "@/assets/business/pulse-shot.webp";
 
 /**
- * Pulse, the second business (the Advisor section that held "02" is archived).
+ * ARCHIVED — not rendered anywhere. Pulse is being merged into Neuron, so the site
+ * presents Neuron alone. Kept so the section can be restored by adding it back to
+ * SolutionsPage (and the pulse entries to the hero links and the home page's
+ * business list).
+ *
+ * Pulse, the second business (the Advisor section that held "02" is archived too).
  * It has no export of its own.
  *
  * It is laid out on the same #F5F5F5 panel as the Neuron and Advisor sections and

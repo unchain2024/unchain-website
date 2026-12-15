@@ -15,8 +15,10 @@ import pulseShot from "@/assets/business/pulse-shot.webp";
  * A #F5F5F5 rounded panel inset 16px from the page edge, 100px of padding, then a
  * list of the businesses. The first row sits on a white card with the export's drop
  * shadow (dy 10, stdDeviation 10, black @4%); the rows after it are the resting state.
- * The export drew two rows; Pulse is the third, drawn the same way, and every row
- * links to its own section of the business page.
+ * The export drew two rows. Only Neuron is listed now: the Advisor and Pulse rows are
+ * archived (removed from `business.items` in content.ts), and their crops and the
+ * Pulse lock-up branch below are kept so either can be restored by adding its item
+ * back. Every row links to its own section of the business page.
  *
  * The thumbnails are cropped exactly as the SVG patterns crop them — the design
  * zooms past `cover`, so the scale/offset is reproduced with background-size and
