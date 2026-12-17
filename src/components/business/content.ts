@@ -35,7 +35,7 @@ export const neuron = {
     index: "01",
     lead: "組織の文脈を理解し、意思決定を資産へ変えるAI。",
     body: "チャットや会議、ドキュメントに散在する情報をつなぎ、組織の文脈を理解。時間とともに失われる意思決定の背景を、誰もが活用できる知識資産として残します。",
-    cta: { label: "サービスサイト", href: "https://pulse.co.jp" },
+    cta: { label: "サービスサイト", href: "https://www.the-neuron.com/ja" },
     photoAlt: "ノートPCに表示されたNEURONのダッシュボード",
     features: {
       eyebrow: "WHAT NEURON DOES",
@@ -52,14 +52,14 @@ export const neuron = {
       eyebrow: "AI-DRIVEN ONTOLOGY",
       heading: ["言葉と言葉をつな", "ぎ、組織の文脈を理", "解する。"],
       body: "会話・ドキュメント・タスクから「誰が・何を・なぜ決定したのか」を読み解く、組織の意味の地図。情報を保存するだけでなく、関係性まで理解します。",
-      cta: { label: "仕組みを詳しく見る", href: "https://pulse.co.jp" },
+      cta: { label: "仕組みを詳しく見る", href: "https://www.the-neuron.com/ja#ontology" },
     },
   },
   en: {
     index: "01",
     lead: "An AI that understands your organisation's context and turns decisions into assets.",
     body: "It connects the information scattered across chats, meetings and documents to understand your organisation's context, and keeps the reasoning behind decisions — normally lost over time — as knowledge anyone can use.",
-    cta: { label: "Visit the product site", href: "https://pulse.co.jp" },
+    cta: { label: "Visit the product site", href: "https://www.the-neuron.com/en" },
     photoAlt: "The NEURON dashboard shown on a laptop",
     features: {
       eyebrow: "WHAT NEURON DOES",
@@ -76,7 +76,7 @@ export const neuron = {
       eyebrow: "AI-DRIVEN ONTOLOGY",
       heading: ["Link meaning to", "meaning, and read", "the organisation."],
       body: "A map of what your organisation means, read out of conversations, documents and tasks — who decided what, and why. It does not just store information, it understands the relationships.",
-      cta: { label: "See how it works", href: "https://pulse.co.jp" },
+      cta: { label: "See how it works", href: "https://www.the-neuron.com/en#ontology" },
     },
   },
 } as const;
@@ -84,8 +84,8 @@ export const neuron = {
 /**
  * Every word inside the ontology figure. The export outlines these to paths in
  * English only; the Japanese set is the localised diagram Neuron published at
- * the-neuron.com/ja/ai-driven-ontology (that page has no counterpart on pulse.co.jp,
- * so the ontology CTA links to the site root).
+ * the-neuron.com/ja/ai-driven-ontology (that page is gone from the new Neuron site, so
+ * the ontology CTA links to the `#ontology` section of its home page).
  *
  * Because the two sets have very different measures, the figure's pills size to
  * their content and are anchored on the centre the design drew them on rather than
@@ -142,8 +142,9 @@ export const ontologyLabels = {
 
 /**
  * ARCHIVED — read only by `PulseSection`, which is no longer rendered. Pulse is being
- * merged into Neuron, so the site presents Neuron alone and Neuron's own links now go
- * to pulse.co.jp. Kept so the section can be restored.
+ * merged into Neuron, so the site presents Neuron alone. Neuron's own links go to
+ * www.the-neuron.com: pulse.co.jp serves the older Pulse site since 2026-12-16. Kept so
+ * the section can be restored.
  *
  * Pulse — copy drawn from pulse.co.jp (en and ja), condensed to the measure the
  * Neuron and Advisor blocks set. The product site's Japanese pages live under `/ja`.
