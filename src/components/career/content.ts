@@ -20,12 +20,12 @@
 
 export const hero = {
   ja: {
-    heading: ["私たちと、", "未来をつくる。"],
-    body: "人々が本当に成し遂げたいことをUNCHAINするテクノロジーを、一緒に。そんな志を持つチームを、私たちは築いています。",
+    heading: ["私たちと一緒に", "働きませんか？"],
+    body: "日本の現場で培われた知恵を、次の世代へ。私たちは、働く人の声を聞き、その経験を仲間と分かち合えるAIをつくっています。",
   },
   en: {
-    heading: ["Build the future", "with us."],
-    body: "We are building a team that wants to make the technology that UNCHAINs what people truly set out to achieve.",
+    heading: ["Join our team."],
+    body: "We want to pass the expertise developed in workplaces across Japan on to the next generation. We listen to people on the job and build AI that helps them share what they’ve learned with colleagues.",
   },
 } as const;
 
@@ -53,22 +53,22 @@ export const why = {
   },
   en: {
     eyebrow: "WHY UNCHAIN",
-    heading: ["A big mission,", "in our own hands."],
+    heading: ["A mission", "we share."],
     cards: [
       {
         id: "mission",
         title: "Mission-driven",
-        body: "We measure a project by its impact on real organisations and real people.",
+        body: "We judge our work by the difference it makes to people and organisations.",
       },
       {
         id: "flexible",
         title: "Flexible by default",
-        body: "A remote-first team, with bases in Tokyo and San Francisco.",
+        body: "We work remotely, with offices in Tokyo and San Francisco.",
       },
       {
         id: "equity",
         title: "We succeed together",
-        body: "Every full-time member is granted meaningful equity.",
+        body: "Every full-time employee receives equity in the company.",
       },
     ],
   },
@@ -193,22 +193,22 @@ export const process = {
   },
   en: {
     eyebrow: "PROCESS",
-    heading: ["Selection process"],
+    heading: ["How we hire"],
     steps: [
       {
         id: "application",
-        title: "Application",
-        body: "Send us your resume and a brief note on what draws you to UNCHAIN.",
+        title: "Application review",
+        body: "Send us your CV and a short note about why you’d like to join UNCHAIN.",
       },
       {
         id: "intro",
-        title: "Intro call",
-        body: "A 30-minute conversation with a team member, to get to know each other.",
+        title: "Introductory call",
+        body: "Spend 30 minutes with a team member getting to know each other.",
       },
       {
         id: "founder",
-        title: "Founder meeting & offer",
-        body: "Meet a founder. If it is a fit, we come back to you within 48 hours.",
+        title: "Founder interview and offer",
+        body: "Meet one of our founders. If we’re a good match, we’ll be in touch within 48 hours.",
       },
     ],
   },

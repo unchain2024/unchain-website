@@ -1,4 +1,4 @@
-import { createContext, useContext, ReactNode } from "react";
+import { createContext, useContext, useLayoutEffect, ReactNode } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 
 export type Lang = "ja" | "en";
@@ -23,7 +23,11 @@ export const LanguageProvider = ({ children }: { children: ReactNode }) => {
   const location = useLocation();
   const navigate = useNavigate();
 
-  const lang: Lang = location.pathname.startsWith("/en") ? "en" : "ja";
+  const lang: Lang = /^\/en(?:\/|$)/.test(location.pathname) ? "en" : "ja";
+
+  useLayoutEffect(() => {
+    document.documentElement.lang = lang;
+  }, [lang]);
 
   const localePath = (path: string) => {
     if (lang === "en") {

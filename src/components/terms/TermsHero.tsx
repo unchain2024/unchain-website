@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { useLang } from "@/lib/language";
+import NeuronPolicyLink from "./NeuronPolicyLink";
 import { hero } from "./content";
 import { GradientCorner } from "./art/HeroArt";
 
@@ -14,9 +15,10 @@ import { GradientCorner } from "./art/HeroArt";
  * Being the page's first section this reserves the height of the header: the export is
  * drawn below the 68px navigation rather than under it.
  */
-const TermsHero = () => {
+const TermsHero = ({ securityPolicy }: { securityPolicy: boolean }) => {
   const { lang } = useLang();
-  const t = hero[lang];
+  const ja = lang === "ja";
+  const heading = securityPolicy ? hero[lang].heading : [ja ? "利用規約" : "Terms of use"];
 
   return (
     <section
@@ -41,19 +43,33 @@ const TermsHero = () => {
             data-probe="hero-heading"
             className="text-[40px] font-bold leading-[44px] tracking-[-0.039em] text-black lg:text-[clamp(48px,5vw,72px)] lg:leading-[1.1111111]"
           >
-            {t.heading.map((line) => (
+            {heading.map((line) => (
               <span key={line} className="block">
                 {line}
               </span>
             ))}
           </h1>
 
-          <p
-            data-probe="hero-date"
-            className="mt-8 text-[16px] leading-[22px] text-hd-eyebrow-ink lg:mt-[38.5px]"
-          >
-            {t.date}
-          </p>
+          {securityPolicy ? (
+            <p data-probe="hero-date" className="mt-8 text-[16px] leading-[22px] text-hd-eyebrow-ink lg:mt-[38.5px]">
+              {hero[lang].date}
+            </p>
+          ) : (
+            <div className="mt-8 max-w-[540px] space-y-7 text-base leading-7 text-hd-body-ink lg:max-w-[48%]">
+              <div>
+                <p>{ja
+                  ? "UNCHAIN株式会社が提供するNeuronの利用条件は、製品サイトに掲載しています。アカウントの管理、会議の録音・文字起こし、データの取扱い、解約に関する規定など、最新の全文をご確認ください。"
+                  : "The Neuron terms of service cover account responsibilities, meeting recordings and transcripts, data use and cancellation. Read the full, current terms on the Neuron website."}</p>
+                <NeuronPolicyLink document="terms" />
+              </div>
+              <div>
+                <p>{ja
+                  ? "Neuronで取得する情報の種類、利用目的、保存期間については、製品のプライバシーポリシーをご覧ください。"
+                  : "For details on what Neuron collects, how it uses the information and how long it keeps it, see the product privacy policy."}</p>
+                <NeuronPolicyLink document="privacy" />
+              </div>
+            </div>
+          )}
         </motion.div>
       </div>
     </section>

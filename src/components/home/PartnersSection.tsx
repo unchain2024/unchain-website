@@ -52,7 +52,7 @@ const PartnersSection = () => {
   const t = partners[lang];
 
   return (
-    <section id="s-partners" data-nav-theme="light" className="w-full bg-hd-panel">
+    <section id="s-partners" data-nav-theme="light" className="w-full scroll-mt-24 bg-hd-panel">
       <div className="mx-auto w-full max-w-[1440px] px-4 pt-16 text-center sm:px-6 lg:pt-[100px]">
         <ScrollReveal>
           <p className="font-mono text-[14px] leading-none text-hd-eyebrow-ink">

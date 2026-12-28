@@ -8,7 +8,7 @@ import { PrinciplesCardArt } from "./art/PrinciplesArt";
  * Our principles — `public/about/Section-2.svg` (1440x728).
  *
  * A #F5F5F5 panel inset 100px from the page edge with 16px of padding. Inside, a 533px
- * navy card holds the heading and the four numbered principles run down a 627px column
+ * navy card holds the heading and the three numbered principles run down a 627px column
  * beside it, separated by hairlines at a 124px pitch.
  *
  * The card's glow and blades are the export's own art, clipped by the card exactly as the
@@ -61,7 +61,7 @@ const PrinciplesSection = () => {
               </div>
             </ScrollReveal>
 
-            {/* ── The four principles ───────────────────────────────────────── */}
+            {/* ── The three principles ───────────────────────────────────────── */}
             <ul className="mt-8 px-4 pb-4 lg:mt-0 lg:px-0 lg:pb-0 lg:pt-[35.6px]">
               {t.items.map((item, i) => (
                 <li

@@ -1,5 +1,5 @@
+import PolicyMeta from "@/components/PolicyMeta";
 import Navigation from "@/components/Navigation";
-import SEO from "@/components/SEO";
 import TrustHero from "@/components/trust/TrustHero";
 import ApproachSection from "@/components/trust/ApproachSection";
 import LayersSection from "@/components/trust/LayersSection";
@@ -18,7 +18,7 @@ import SiteFooter from "@/components/home/SiteFooter";
 const TrustSecurityPage = () => {
   return (
     <div className="min-h-screen bg-background">
-      <SEO type="website" />
+      <PolicyMeta path="/trust-security" />
       <Navigation />
       <TrustHero />
       <ApproachSection />

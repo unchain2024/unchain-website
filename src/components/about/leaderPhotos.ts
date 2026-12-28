@@ -12,8 +12,6 @@ import haradaShot from "@/assets/about/leader-harada.webp";
  *   ebina   584.662, 443     418.313 square   (card at 525.333, 332)
  *   harada  992.877, 392     428.84 x 571.786 (card at 930.666, 332)
  *
- * The drawer reuses the same images in one shared box — see LeaderDrawer.
- *
  * Advisor portraits are not in the export, so they are served from `public/about` rather
  * than imported. `advisor-ujwal.webp` is an 837px square cut-out with a transparent
  * background, framed like leader-ebina (head top at ~10% of the canvas), so it reuses

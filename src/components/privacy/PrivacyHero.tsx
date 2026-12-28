@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { useLang } from "@/lib/language";
+import NeuronPolicyLink from "@/components/terms/NeuronPolicyLink";
 import { GradientCorner } from "@/components/terms/art/HeroArt";
 
 /**
@@ -64,6 +65,12 @@ const PrivacyHero = () => {
           >
             {lang === "ja" ? "制定日：2026年3月1日" : "Established: March 1, 2026"}
           </p>
+          <div className="mt-8 max-w-[480px] text-[16px] leading-6 text-hd-body-ink lg:max-w-[48%]">
+            <p>{lang === "ja"
+              ? "このページでは、UNCHAIN株式会社の個人情報の取扱いについてご説明します。Neuronのご利用に伴うデータの取扱いについては、製品のプライバシーポリシーをご確認ください。"
+              : "This policy describes how UNCHAIN handles personal information. For details about data collected when you use Neuron, see the product privacy policy."}</p>
+            <NeuronPolicyLink document="privacy" />
+          </div>
         </motion.div>
       </div>
     </section>
