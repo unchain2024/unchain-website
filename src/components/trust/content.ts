@@ -24,19 +24,19 @@ export const hero = {
     body: "組織の重要な文脈を扱うからこそ、セキュリティ、透明性、人によるコントロールを設計の中心に置きます。",
   },
   en: {
-    heading: ["Trust is not a feature.", "It is a design", "philosophy."],
-    body: "Because we handle the context an organisation depends on, security, transparency and human control sit at the centre of everything we design.",
+    heading: ["Trust starts", "with design."],
+    body: "We design Neuron around security, transparency and human oversight because it handles sensitive information about how your organisation works.",
   },
 } as const;
 
 export const approach = {
   ja: {
     eyebrow: "OUR APPROACH",
-    heading: ["安心してAIを使え", "る、4つの基本原則。"],
+    heading: ["安心してAIを使うための", "4つの基本原則。"],
     cards: [
       {
         id: "readonly",
-        title: "読み取り専用連携",
+        title: "アクセス権限の管理",
         body: "既存ツールの権限を尊重し、必要な情報だけを安全に参照します。",
       },
       {
@@ -46,8 +46,8 @@ export const approach = {
       },
       {
         id: "notraining",
-        title: "学習に使用しない",
-        body: "お客様のデータを基盤モデルの学習に使用することはありません。",
+        title: "AIの学習には不使用",
+        body: "お客様のデータをAIモデルの学習には使用しません。品質の評価・改善への利用は管理者が停止できます。",
       },
       {
         id: "human",
@@ -58,12 +58,12 @@ export const approach = {
   },
   en: {
     eyebrow: "OUR APPROACH",
-    heading: ["Four principles that make", "AI safe to rely on."],
+    heading: ["Four principles for", "responsible AI."],
     cards: [
       {
         id: "readonly",
-        title: "Read-only access",
-        body: "We honour the permissions in your tools and read only what is needed.",
+        title: "Access controls",
+        body: "We respect your existing access permissions and retrieve only the information needed.",
       },
       {
         id: "encryption",
@@ -72,13 +72,13 @@ export const approach = {
       },
       {
         id: "notraining",
-        title: "Never used for training",
-        body: "Your data is never used to train foundation models.",
+        title: "No AI training",
+        body: "We do not train AI models on customer data. Administrators can opt out of its use for quality checks and improvements.",
       },
       {
         id: "human",
         title: "People decide",
-        body: "AI supports the judgement; the final call always stays with people.",
+        body: "AI helps people assess their options. People make the final decision.",
       },
     ],
   },
@@ -91,43 +91,38 @@ export const layers = {
     /* `num` is drawn into the plate it labels, so it is part of the diagram's copy. */
     items: [
       { id: "tools", num: "01", title: "あなたのツール", body: "Slack・ドキュメント・タスク" },
-      { id: "access", num: "02", title: "安全なアクセス", body: "読み取り専用・権限" },
-      { id: "neuron", num: "03", title: "ニューロン", body: "暗号化されたコンテキスト層" },
+      { id: "access", num: "02", title: "安全なアクセス", body: "連携先のアクセス権限" },
+      { id: "neuron", num: "03", title: "Neuron", body: "暗号化されたコンテキスト層" },
       { id: "team", num: "04", title: "あなたのチーム", body: "人間の判断" },
     ],
   },
   en: {
     eyebrow: "SECURITY LAYERS",
-    heading: ["From where data enters,", "to where decisions leave."],
+    heading: ["How data informs", "decisions"],
     items: [
       { id: "tools", num: "01", title: "Your tools", body: "Slack · documents · tasks" },
-      { id: "access", num: "02", title: "Secure access", body: "Read-only · permissions" },
+      { id: "access", num: "02", title: "Secure access", body: "Access permissions" },
       { id: "neuron", num: "03", title: "Neuron", body: "The encrypted context layer" },
       { id: "team", num: "04", title: "Your team", body: "Human judgement" },
     ],
   },
 } as const;
 
-/**
- * The three documents the page links out to. `/terms-of-use` carries the information
- * security policy on this site, and the footer's legal row points its 利用規約 entry at the
- * same page, so these hrefs mirror the footer rather than inventing new routes.
- */
 export const policies = {
   ja: {
     eyebrow: "POLICIES",
     heading: ["私たちの約束を、", "明文化しています。"],
     rows: [
-      { id: "security", label: "情報セキュリティ基本方針", href: "/terms-of-use" },
+      { id: "security", label: "情報セキュリティ基本方針", href: "/security-policy" },
       { id: "privacy", label: "プライバシーポリシー", href: "/privacy-policy" },
       { id: "terms", label: "利用規約", href: "/terms-of-use" },
     ],
   },
   en: {
     eyebrow: "POLICIES",
-    heading: ["Our commitments,", "written down."],
+    heading: ["Our policies", "and terms"],
     rows: [
-      { id: "security", label: "Information security policy", href: "/terms-of-use" },
+      { id: "security", label: "Information security policy", href: "/security-policy" },
       { id: "privacy", label: "Privacy policy", href: "/privacy-policy" },
       { id: "terms", label: "Terms of use", href: "/terms-of-use" },
     ],

@@ -12,11 +12,11 @@
 export const hero = {
   ja: {
     heading: "まずは、現在の課題から。",
-    body: "NEURONのデモ、AI Native Advisorのご相談、採用や取材について、お気軽にお問い合わせください。",
+    body: "UNCHAINへの協業・取材などのお問い合わせはこちらから。Neuronの機能・活用例は、Neuron公式サイトでご覧いただけます。",
   },
   en: {
-    heading: "Start with the problem in front of you.",
-    body: "A NEURON demo, an AI Native Advisor consultation, a role, or a press enquiry — whatever it is, get in touch.",
+    heading: "How can we help?",
+    body: "Use this form for partnership proposals, media enquiries or other questions about UNCHAIN. Visit the Neuron website to explore its features and see how teams use it.",
   },
 } as const;
 
@@ -130,7 +130,7 @@ export const success = {
   en: {
     heading: "Message sent.",
     body:
-      "Thank you for reaching out. We will come back to you within two business days. In the meantime, here is the UNCHAIN company overview.",
+      "Thank you for contacting us. We’ll reply within two business days. In the meantime, you can download our company overview below.",
     /* One deck, so the label names the thing rather than the language. */
     downloads: [
       { lang: "en", label: "Download the overview", file: FILE_EN },
@@ -145,11 +145,11 @@ export const meta = {
   ja: {
     title: "お問い合わせ",
     description:
-      "NEURONのデモ、AI Native Advisorのご相談、採用や取材について、お気軽にお問い合わせください。",
+      "UNCHAINへの協業・取材などのお問い合わせはこちらから。Neuronの機能・活用例は、Neuron公式サイトでご覧いただけます。",
   },
   en: {
     title: "Contact",
     description:
-      "Get in touch about a NEURON demo, an AI Native Advisor consultation, careers or press.",
+      "Use this form for partnership proposals, media enquiries or other questions about UNCHAIN. Visit the Neuron website to explore its features and see how teams use it.",
   },
 } as const;

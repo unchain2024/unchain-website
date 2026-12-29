@@ -50,6 +50,7 @@ const pageRoutes = (
     <Route path="trust-security" element={<TrustSecurityPage />} />
     <Route path="privacy-policy" element={<PrivacyPolicyPage />} />
     <Route path="terms-of-use" element={<TermsOfUsePage />} />
+    <Route path="security-policy" element={<TermsOfUsePage securityPolicy />} />
   </>
 );
 

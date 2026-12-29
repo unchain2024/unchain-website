@@ -24,33 +24,31 @@ export const mission = {
     eyebrow: "MISSION",
     heading: ["UNCHAIN THE", "WORLD"],
     lead: "人の可能性を、組織の可能性を解き放ち、それぞれのMISSIONをUNCHAINする。",
-    body: "時間や人手の不足、分散した知識、複雑化した組織、過去の常識。本来向き合うべきMISSIONの時間が、日々の制約に奪われています。テクノロジー、とりわけAIは、そのCHAINを解くために存在する。私たちはそう信じています。",
+    body: "企業のあらゆる知識をつなぎ、AIが理解できる形へ。そのために、UNCHAINは企業ごとの業務オントロジーを構築します。",
   },
   en: {
     eyebrow: "MISSION",
     heading: ["UNCHAIN THE", "WORLD"],
-    lead: "Unchain the potential of people, the potential of organisations, and the mission each of them carries.",
-    body: "Too little time and too few hands, knowledge scattered everywhere, organisations grown complex, the habits of the past. The hours that should go to the mission are taken by the constraints of the day. Technology, and AI above all, exists to break those chains. That is what we believe.",
+    lead: "Our mission is to help people and organisations reach their full potential.",
+    body: "We connect knowledge across a company so AI can understand it. To do that, we build a business ontology for each company, mapping how its people, processes and decisions relate to one another.",
   },
 } as const;
 
 export const vision = {
   ja: {
-    // The export sets this heading in English on the Japanese page; it is Japanese here
-    // instead, broken after the particle so both lines clear the body column at x=860.
     eyebrow: "VISION",
-    heading: ["日本のすべての産業を", "AIネイティブに"],
+    heading: ["日本のすべての企業で、", "データがつながり、", "誰もが使えるように。"],
     body: [
-      "AIを一機能として加えるのではなく、組織と産業そのものがAIを前提に設計・進化していく状態へ。",
-      "日本に蓄積された世界トップレベルの知見と技術を次世代へ継承し、ここで生まれた変革を世界へ広げます。",
+      "部署やシステムの壁を越えて、社内に散らばるデータがつながる。",
+      "誰もが自分の言葉でAIに問いかけ、必要な情報を日々の仕事に生かせる。そんな働き方を、日本中の企業で当たり前にします。",
     ],
   },
   en: {
     eyebrow: "VISION",
-    heading: ["Make Industries AI", "Native From Japan"],
+    heading: ["Connected data", "everyone can use."],
     body: [
-      "Not AI bolted on as one more feature, but organisations and whole industries designed and evolving on the assumption of it.",
-      "We pass Japan's world-class expertise and technology on to the next generation, and take the change born here to the rest of the world.",
+      "We envision a future where every company in Japan can connect data across departments and systems.",
+      "Anyone can ask AI a question in their own words and put the answer to work.",
     ],
   },
 } as const;
@@ -58,85 +56,79 @@ export const vision = {
 export const principles = {
   ja: {
     eyebrow: "OUR PRINCIPLES",
-    heading: ["私たちが大切", "にする、4つ", "の原則。"],
+    heading: ["私たちが", "大切にする、", "3つの原則。"],
     items: [
       {
         n: "01",
         title: "ミッション・ファースト",
-        body: "収益・成長・技術は手段。すべての意思決定をミッションに照らして評価します。",
+        body: "迷ったときは、人と組織の可能性をどれだけ広げられるかで決めます。",
       },
       {
         n: "02",
         title: "徹底的な明確さ",
-        body: "直接的かつ正確に伝える。曖昧さを排除し、チームの速度を高めます。",
+        body: "同じ言葉でも、現場が違えば意味は変わります。相手の言葉に耳を傾け、認識をそろえます。",
       },
       {
         n: "03",
         title: "長く残るものをつくる",
-        body: "応急処置ではなく、信頼でき、保守でき、回復力のあるものを構築します。",
-      },
-      {
-        n: "04",
-        title: "人間を中心に",
-        body: "AIは人間の能力を拡張するために存在します。人を意思決定の中心に保ちます。",
+        body: "今日の判断の理由まで残し、次に挑む人がその経験を生かせるようにします。",
       },
     ],
   },
   en: {
     eyebrow: "OUR PRINCIPLES",
-    heading: ["The four", "principles we", "hold to."],
+    heading: ["Three principles", "guide our work."],
     items: [
       {
         n: "01",
         title: "Mission first",
-        body: "Revenue, growth and technology are means. Every decision is judged against the mission.",
+        body: "When the choice is difficult, we ask which option will help people and organisations achieve more.",
       },
       {
         n: "02",
-        title: "Radical clarity",
-        body: "Say it directly and precisely. Remove ambiguity and the team moves faster.",
+        title: "Clarity in communication",
+        body: "The same word can mean different things to different teams. We listen carefully and check that we understand each other.",
       },
       {
         n: "03",
         title: "Build what lasts",
-        body: "No stopgaps: we build things that can be trusted, maintained and recovered.",
-      },
-      {
-        n: "04",
-        title: "People at the centre",
-        body: "AI exists to extend human ability. We keep people at the centre of every decision.",
+        body: "We record why we make decisions so the next person facing a similar challenge can learn from our experience.",
       },
     ],
   },
 } as const;
 
-/**
- * Leadership. `bio` is only shown in the detail drawer (`section1.svg`), which opens from
- * a card's arrow button; `prev`/`next` there walk this same order.
- */
 export const leadership = {
   ja: {
     eyebrow: "LEADERSHIP",
+    advisorLabel: "ADVISORS",
     heading: ["異なる強みを、", "ひとつの使命へ。"],
     open: "プロフィールを見る",
-    close: "閉じる",
-    prev: "前のメンバー",
-    next: "次のメンバー",
-    members: [
+    close: "表に戻す",
+    leaders: [
       {
         id: "ebina",
         name: "蛯名 瑠偉",
-        role: "共同創業者 兼 CEO",
+        role: "代表取締役社長 CEO",
         alt: "蛯名 瑠偉",
         bio: "中学卒業後すぐにIT業界へスカウトされ、10代からエンジニアとしてのキャリアを歩む。大規模データプラットフォームをゼロから設計・構築し、NTT西日本の全国規模データパイプラインや、政府記録のデジタル化を担うB2Bプラットフォームの開発を主導してきた。現在は機械学習・LLM領域の研究開発に軸足を置き、その知見をプロダクトに還元している。",
       },
       {
         id: "harada",
         name: "原田 大蔵",
-        role: "共同創業者 兼 COO",
+        role: "取締役副社長 COO",
         alt: "原田 大蔵",
         bio: "15歳でアウトドア用品会社を共同設立し、4年間で販売網を400店舗以上へと拡大させた。並行して大手企業CMの作曲・プロデュースも手掛け、ブランドをつくる側とそれを届ける側の両方を経験。Fortune 500企業が主催するビジネスピッチコンテストでは複数回の優勝を果たしている。金融・コンサルティングの現場を野村證券およびProtivitiで経験し、現在に至る。",
       },
+      {
+        id: "kumar",
+        name: "ウジュワル・クマール",
+        role: "AIリード",
+        alt: "ウジュワル・クマール",
+        bio: "NethermindのJapan Lead of Applied AI & Engineeringとして、SMBC日興証券向けのAIシステム開発を率いる。ルネサス エレクトロニクスではAIスペシャリストとして、全世界22,000人の従業員を対象とするエンタープライズAI変革を推進。東京大学 松尾研究室のAI研究者でもある。",
+      },
+    ],
+    advisors: [
       {
         id: "saito",
         name: "斉藤 利治",
@@ -145,49 +137,57 @@ export const leadership = {
         bio: "高校生時代にナムコ「パックマン」の開発に携わり、その後もセガ「ドリームキャスト」をはじめ、日本のゲーム産業を代表するプロダクトの開発に従事。KDDIテクノロジー株式会社では代表取締役社長を務め、現在は株式会社アスコンの取締役CTOを務めている。",
       },
       {
-        id: "kumar",
-        name: "Ujwal Kumar",
-        role: "AIアドバイザー",
-        alt: "Ujwal Kumar",
-        bio: "NethermindのJapan Lead of Applied AI & Engineeringとして、SMBC日興証券向けのAIシステム開発を率いる。ルネサス エレクトロニクスではAIスペシャリストとして、全世界22,000人の従業員を対象とするエンタープライズAI変革を推進。東京大学 松尾研究室のAI研究者でもある。",
+        id: "yamamoto",
+        name: "山本 健一",
+        role: "上席顧問",
+        alt: "山本 健一",
+        bio: "ソニー株式会社と日本電産株式会社で31年間、B2Bの海外営業を担当。米国、ブラジル、メキシコ、韓国、オランダに通算15年間駐在し、ソニー韓国カンパニープレジデント、日本電産ヨーロッパ社長を歴任。帰国後は株式会社ボルテックスで、投資用不動産を活用した財務コンサルティングを通じて企業の経営課題の解決を支援。",
       },
     ],
   },
   en: {
     eyebrow: "LEADERSHIP",
-    heading: ["Different strengths,", "one single mission."],
+    advisorLabel: "ADVISORS",
+    heading: ["Different strengths,", "one mission."],
     open: "View profile",
-    close: "Close",
-    prev: "Previous member",
-    next: "Next member",
-    members: [
+    close: "Show front",
+    leaders: [
       {
         id: "ebina",
         name: "Lui Ebina",
         role: "CEO & Co-Founder",
         alt: "Lui Ebina",
-        bio: "He began his career as a software engineer immediately after graduating from junior high school. Since then, he has designed and built large-scale data platforms from the ground up, leading the development of nationwide data pipelines for NTT West and a B2B platform for digitizing government records. He currently focuses on machine learning and large language model (LLM) research and development, translating cutting-edge technologies into practical products.",
+        bio: "Lui began working as a software engineer after finishing junior high school. He led the development of nationwide data pipelines for NTT West and a B2B platform for digitising government records. Today, he turns research in machine learning and large language models into products.",
       },
       {
         id: "harada",
         name: "Taizo Harada",
         role: "Co-Founder & COO",
         alt: "Taizo Harada",
-        bio: "At 15 he co-founded an outdoor equipment company and grew its distribution to more than 400 stores in four years. Alongside that he composed and produced commercials for major brands, experiencing both the building of a brand and the delivering of it. He has won multiple business pitch contests hosted by Fortune 500 companies, and came to UNCHAIN by way of finance and consulting at Nomura Securities and Protiviti.",
+        bio: "Taizo co-founded an outdoor equipment company at 15 and expanded distribution to more than 400 stores in four years. He also composed and produced music for major advertising campaigns and won several pitch competitions hosted by Fortune 500 companies. Before UNCHAIN, he gained experience in finance at Nomura Securities and consulting at Protiviti.",
       },
+      {
+        id: "kumar",
+        name: "Ujwal Kumar",
+        role: "AI Lead",
+        alt: "Ujwal Kumar",
+        bio: "Ujwal leads applied AI and engineering in Japan at Nethermind, where he oversees AI development for SMBC Nikko Securities. At Renesas Electronics, he works on AI adoption across a global workforce of 22,000. He also conducts AI research at the University of Tokyo’s Matsuo Lab.",
+      },
+    ],
+    advisors: [
       {
         id: "saito",
         name: "Toshiharu Saito",
         role: "Technical Advisor",
         alt: "Toshiharu Saito",
-        bio: "While still in high school he worked on Namco's Pac-Man, and went on to build products that defined Japan's games industry, among them Sega's Dreamcast. He served as President and Representative Director of KDDI Technology, and is now Director and CTO of Ascon.",
+        bio: "Toshiharu worked on Namco’s Pac-Man while still in high school and later helped develop Sega’s Dreamcast. He served as President and Representative Director of KDDI Technology and is now a director and CTO at Ascon.",
       },
       {
-        id: "kumar",
-        name: "Ujwal Kumar",
-        role: "AI Advisor",
-        alt: "Ujwal Kumar",
-        bio: "Japan Lead of Applied AI & Engineering at Nethermind, developing AI systems for SMBC Nikko Securities. Also serves as an AI Specialist at Renesas Electronics, driving enterprise AI transformation across 22,000 employees globally. AI researcher at the University of Tokyo's Matsuo Lab.",
+        id: "yamamoto",
+        name: "Kenichi Yamamoto",
+        role: "Senior Advisor",
+        alt: "Kenichi Yamamoto",
+        bio: "Kenichi spent 31 years in international B2B sales at Sony and Nidec, including 15 years across the US, Brazil, Mexico, South Korea and the Netherlands. He served as president of Sony Korea and Nidec Europe. After returning to Japan, he advised companies at Vortex on how real estate investments could help address their financial and business challenges.",
       },
     ],
   },
@@ -217,22 +217,22 @@ export const dei = {
   },
   en: {
     eyebrow: "DIVERSITY, EQUITY & INCLUSION",
-    heading: "Every difference, a strength of the whole.",
+    heading: "Our differences make us stronger.",
     items: [
       {
         id: "diversity",
         title: "Diversity",
-        body: "We want an organisation where people of many backgrounds, experiences and perspectives come together and play to their strengths.",
+        body: "We bring together people with different backgrounds, experiences and perspectives so everyone can contribute their strengths.",
       },
       {
         id: "equity",
         title: "Equity",
-        body: "We build an environment with fair access to the opportunities and support each person needs to do their best work.",
+        body: "We give people fair access to the opportunities and support they need to do their best work.",
       },
       {
         id: "inclusion",
         title: "Inclusion",
-        body: "We grow a culture where everyone is respected, can speak up safely, and takes part in decisions.",
+        body: "We want everyone to feel respected, speak freely and have a voice in decisions.",
       },
     ],
   },
@@ -250,7 +250,7 @@ export const company = {
       { label: "資本金", value: "200万円" },
       { label: "従業員数", value: "10名（業務委託を含む）" },
       { label: "所在地", value: "東京都中央区日本橋蛎殻町1丁目5-1オイスタービル2階" },
-      { label: "主要取引銀行", value: ["住信SBIネット銀行", "みずほ銀行"] },
+      { label: "主要取引銀行", value: ["ドコモSMTBネット銀行", "みずほ銀行"] },
       { label: "顧問弁護士", value: "AZX総合法律事務所" },
     ],
   },
@@ -276,7 +276,7 @@ export const japan = {
     body: "私たちは、組織と人の可能性をAIで解き放つAIカンパニーです。日本から、産業そのものをAIネイティブへと変えていきます。",
   },
   en: {
-    heading: ["All of it,", "from Japan."],
-    body: "We are an AI company that unlocks the potential of organisations and the people in them. From Japan, we are turning industry itself AI-native.",
+    heading: ["It starts", "in Japan."],
+    body: "We build AI to help people and organisations reach their full potential. Starting in Japan, we’re helping industries rethink how they work with AI.",
   },
 } as const;

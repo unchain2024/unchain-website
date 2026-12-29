@@ -1,26 +1,3 @@
-/**
- * All terms-of-use page copy, hardcoded per language.
- *
- * The Japanese strings are the ones the design files in `public/termofuse` draw — that
- * export outlines every line to a `<path>`, so nothing in it is usable as text. The
- * English strings are what the language toggle shows on `/en/terms-of-use`: the layout is
- * identical in both, only the words change.
- *
- * Nothing here is fetched, templated or baked into an image, so every string stays real,
- * selectable DOM text.
- *
- * The export's third policy item is drawn with a stray leading space — its first line's
- * ink starts at x=426.1 where every other item's starts at 422.4, and its own wrapped lines
- * go back to 422.4. It is the same hard-wrap paste artefact `src/components/about/content.ts`
- * and `src/components/career/content.ts` drop, so it is dropped here too; the cost is that
- * item's first two lines fitting one more character than the export's do.
- *
- * The hero heading is an array because each entry is drawn as its own line. The export
- * hard-breaks the Japanese mid-word ("情報セキュリ" / "ティ基本方針") to fit its 72px
- * measure, but the title reads as one phrase and clears the 1280px gutter on one line, so
- * it is kept whole here and only wraps where the viewport is genuinely too narrow.
- */
-
 export const hero = {
   ja: {
     heading: ["情報セキュリティ基本方針"],
@@ -35,7 +12,7 @@ export const hero = {
 export const policy = {
   ja: {
     intro:
-      "UNCHAIN株式会社（以下、当社）は、「AIセキュリティで、自律型AIエージェントを守る。」を理念とし、事業を行っています。当社の事業の中で取り扱う、お客様の情報をはじめとする情報資産は、当社の経営基盤として極めて重要なものです。漏洩、き損、滅失等のリスクから、情報資産を保護することの重要性を認識した役員や従業員を含めた、情報資産を扱う者が本方針を遵守し、情報資産の機密性、完全性、可用性といった情報セキュリティを維持するための活動を実践します。",
+      "UNCHAIN株式会社は、お客様からお預かりする情報をはじめ、事業で取り扱う情報資産を漏えい、き損、滅失などのリスクから守ります。役員、従業員を含むすべての情報取扱者は、本方針を遵守し、情報資産の機密性、完全性、可用性の維持に取り組みます。",
     heading: "基本方針",
     items: [
       "情報資産を保護するために、情報セキュリティ方針ならびに、それにまつわる規程類を策定し、これに従って業務を行うとともに、情報セキュリティに関連する法令、規制その他の規範、及び、お客様との契約事項を遵守いたします。",
@@ -50,7 +27,7 @@ export const policy = {
   },
   en: {
     intro:
-      'UNCHAIN Co., Ltd. (hereinafter referred to as "the Company") operates its business under the philosophy of "Protecting autonomous AI agents through AI security." The information assets handled in the course of our business, including customer information, are critically important as the foundation of our management. All persons who handle information assets — including officers and employees who recognize the importance of protecting information assets from risks such as leakage, damage, and loss — shall comply with this policy and practice activities to maintain the confidentiality, integrity, and availability of information assets.',
+      "UNCHAIN Inc. protects the information entrusted to us by customers and the information we use in our business against disclosure, damage and loss. Everyone who handles this information, including officers and employees, follows this policy to preserve its confidentiality, integrity and availability.",
     heading: "Basic Policy",
     items: [
       "To protect information assets, we shall establish an information security policy and related regulations, conduct business in accordance with them, and comply with laws, regulations, and other standards related to information security, as well as contractual obligations with our customers.",
@@ -60,7 +37,7 @@ export const policy = {
       "We shall take appropriate measures against information security events and incidents, and establish response procedures in advance to minimize damage in the event of such occurrences, responding promptly and taking appropriate corrective action. In particular, for incidents that may cause business interruption, we shall establish a management framework, review it regularly, and ensure our business continuity.",
       "We shall establish an information security management system with defined objectives to realize our basic philosophy, implement it, and continuously review and improve it.",
     ],
-    signature: "UNCHAIN Co., Ltd. — Representative Director",
+    signature: "UNCHAIN Inc. — Representative Director",
     contactLabel: "For security-related inquiries, including vulnerability reports",
   },
 } as const;

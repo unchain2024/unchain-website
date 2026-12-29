@@ -2,7 +2,7 @@ import ScrollReveal from "@/components/ScrollReveal";
 import { useLang } from "@/lib/language";
 import { neuron } from "./content";
 import { ChevronRight } from "@/components/home/icons";
-import { NumberOne, NeuronWordmark, ExternalArrow } from "./art/Marks";
+import { NeuronWordmark, ExternalArrow } from "./art/Marks";
 import { RiskRadarArt, DecisionMemoryArt, ContextArt, AskAnythingArt } from "./art/CardArt";
 import OntologyDiagram from "./OntologyDiagram";
 import neuronShotEn from "@/assets/business/neuron-shot.webp";
@@ -67,17 +67,9 @@ const NeuronSection = () => {
           {/* ── Product intro ─────────────────────────────────────────────── */}
           <div className="lg:flex lg:items-start lg:justify-between">
             <ScrollReveal data-probe="neuron-intro" className="lg:w-[48.0132%] lg:shrink-0">
-              {/* Both marks carry the export's own left bearing, so they are nudged
-                  out to sit where Figma drew them rather than flush to the gutter. */}
-              <NumberOne className="ml-[9px] mt-[13.5px] h-[48px] w-[57.21px]" />
+              <NeuronWordmark className="ml-[7px] h-[43.61px] w-[178.22px] text-black" />
 
-              <NeuronWordmark className="ml-[7px] mt-[36px] h-[43.61px] w-[178.22px] text-black" />
-
-              <p data-probe="neuron-lead" className="mt-[24px] text-[16px] leading-[22px] text-hd-eyebrow-ink">
-                {t.lead}
-              </p>
-
-              <p className="mt-[22px] max-w-[450px] text-[16px] leading-[22px] text-hd-eyebrow-ink">
+              <p className="mt-[24px] max-w-[450px] text-[16px] leading-[22px] text-hd-eyebrow-ink">
                 {t.body}
               </p>
 

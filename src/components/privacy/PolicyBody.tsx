@@ -97,7 +97,7 @@ const PolicyBody = () => {
               <P probe="policy-intro">
                 {ja
                   ? "UNCHAIN株式会社（以下「当社」といいます。）は、当社が取得する個人情報（個人情報の保護に関する法律（平成十五年法律第五十七号、以下「個人情報保護法」といいます。）にいう「個人情報」を指すものとし、生存する個人に関する情報であって、当該情報に含まれる氏名、生年月日その他の記述等により特定の個人を識別できるもの又は個人識別符号が含まれるものを指します。）の取扱いについて、以下のとおりプライバシーポリシー（以下「本ポリシー」といいます。）を定めます。"
-                  : "UNCHAIN Co., Ltd. (hereinafter referred to as “the Company”) hereby establishes this Privacy Policy (hereinafter referred to as “this Policy”) regarding the handling of personal information (as defined under the Act on the Protection of Personal Information (Act No. 57 of 2003, hereinafter referred to as the “Personal Information Protection Act”), meaning information about a living individual that can identify a specific individual by name, date of birth, or other descriptions contained therein, or that includes a personal identification code) acquired by the Company."}
+                  : "This Privacy Policy describes how UNCHAIN Inc. (the Company) handles the personal information it collects. Personal information has the meaning given in Japan’s Act on the Protection of Personal Information (Act No. 57 of 2003). It includes information about a living individual that identifies them by name, date of birth or other details, or that contains a personal identification code."}
               </P>
             </ScrollReveal>
 
@@ -323,7 +323,7 @@ const PolicyBody = () => {
               <P className="mt-3">
                 {ja
                   ? "ご意見、ご質問等のお申出その他利用者情報の取扱いに関するお問い合わせについては、下記の窓口までお願い致します。"
-                  : "For any opinions, questions, or other inquiries regarding the handling of user information, please contact the following."}
+                  : "For questions or requests about how we handle your personal information, contact our privacy team."}
               </P>
               {/* Two lines rather than one block: the desk name keeps the body's 22px leading
                   (which is what puts it 12px under the paragraph above) and the address
@@ -332,7 +332,12 @@ const PolicyBody = () => {
                 <p data-probe="policy-desk" className="text-[16px] leading-[22px] text-black">
                   {ja
                     ? "UNCHAIN株式会社　プライバシーポリシー担当窓口"
-                    : "UNCHAIN Co., Ltd. — Privacy Policy Inquiry Desk"}
+                    : "UNCHAIN Inc. — Privacy enquiries"}
+                </p>
+                <p className="mt-2 text-[16px] leading-6 text-hd-body-ink">
+                  {ja ? "代表取締役　蛯名 瑠偉" : "Representative Director: Lui Ebina"}<br />
+                  {ja ? "〒103-0014 東京都中央区日本橋蛎殻町1丁目5-1 オイスタービル2階"
+                    : "Oyster Building 2F, 1-5-1 Nihonbashi Kakigaracho, Chuo-ku, Tokyo 103-0014, Japan"}
                 </p>
                 <p data-probe="policy-mail" className="mt-[2px] text-[16px] leading-[24px] text-hd-body-ink">
                   <a

@@ -76,11 +76,11 @@ const CtaSection = () => {
       />
 
       {/* The mobile export keeps the banner at 700px tall and centres the same stack
-          in it: a 49x59 mark, the heading at 32px, the two-line body, and the pair of
-          links as full-measure 50px pills on a 16px gutter. */}
+          in it: a 49x59 mark, the heading at 32px, the two-line body, and the contact
+          link as a full-measure 50px pill on a 16px gutter. */}
       {/* The 16px gutter is what lets the Japanese heading keep the export's two-line
           break: at 32px the first line measures 352px, which a 24px gutter is 7px short
-          of. The links keep their own 345px measure inside it. */}
+          of. The link keeps its own 345px measure inside it. */}
       <div className="relative z-10 mx-auto flex min-h-[700px] w-full max-w-[1440px] flex-col items-center justify-center px-4 py-16 text-center sm:px-6 lg:min-h-[597px] lg:justify-start lg:py-0 lg:pt-[118px]">
         <ScrollReveal className="flex w-full flex-col items-center">
           <UnchainMark className="h-[59px] w-[49px] text-[#0A0A0A] lg:h-[75px] lg:w-[64px]" />
@@ -106,13 +106,6 @@ const CtaSection = () => {
             >
               {t.primary.label}
               <ChevronRight className="text-white" />
-            </Link>
-
-            <Link
-              to={localePath(t.secondary.href)}
-              className="flex h-[50px] items-center justify-center rounded-full border border-hd-hairline text-[16px] leading-none text-black transition-colors hover:bg-black/5 lg:inline-flex lg:px-[17px]"
-            >
-              {t.secondary.label}
             </Link>
           </div>
         </ScrollReveal>

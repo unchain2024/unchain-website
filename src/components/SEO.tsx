@@ -1,3 +1,4 @@
+import { useLang } from "@/lib/language";
 import { Helmet } from "react-helmet-async";
 import { SITE_URL } from "@/lib/articleLinks";
 
@@ -25,7 +26,7 @@ export type SEOProps = {
 
 export default function SEO({
   title = "UNCHAIN | Unchain The World",
-  description = "UNCHAIN株式会社 — 組織型AI（A.O.I）の力で世界をUNCHAINする",
+  description: providedDescription,
   type = "website",
   image = DEFAULT_LOGO,
   url = typeof window !== "undefined" ? window.location.href : SITE_URL,
@@ -37,6 +38,10 @@ export default function SEO({
   faqData,
   organization = false,
 }: SEOProps) {
+  const { lang } = useLang();
+  const description = providedDescription ?? (lang === "en"
+    ? "UNCHAIN builds Neuron, an AI solution that connects company knowledge and helps teams understand how decisions were made."
+    : "UNCHAIN株式会社 — 組織型AI（A.O.I）の力で世界をUNCHAINする");
   const canonicalUrl = canonical || url;
   // Schema generation
   const schemas = [];
@@ -48,7 +53,7 @@ export default function SEO({
       name: "UNCHAIN Co., Ltd.",
       url: SITE_URL,
       logo: DEFAULT_LOGO,
-      description: "組織型AI（A.O.I）の力で世界をUNCHAINする",
+      description,
     });
   }
 

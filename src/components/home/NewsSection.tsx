@@ -60,7 +60,7 @@ const NewsSection = () => {
   const slugIndex = useMemo(() => buildSlugIndex(sluggable), [sluggable]);
 
   return (
-    <section id="s-news" data-nav-theme="light" className="w-full bg-white">
+    <section id="s-news" data-nav-theme="light" className="w-full scroll-mt-24 bg-white">
       <div className="mx-auto w-full max-w-[1440px] px-6 pb-12 pt-10 sm:py-20 lg:px-[clamp(48px,8.3333vw,120px)] lg:pb-[106px] lg:pt-[102px]">
         <ScrollReveal>
           <p className="font-mono text-[14px] leading-none text-hd-eyebrow-ink">

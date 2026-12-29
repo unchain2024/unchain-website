@@ -1,3 +1,4 @@
+import PolicyMeta from "@/components/PolicyMeta";
 import Navigation from "@/components/Navigation";
 import PrivacyHero from "@/components/privacy/PrivacyHero";
 import PolicyBody from "@/components/privacy/PolicyBody";
@@ -15,6 +16,7 @@ import SiteFooter from "@/components/home/SiteFooter";
 const PrivacyPolicyPage = () => {
   return (
     <div className="min-h-screen bg-white">
+      <PolicyMeta path="/privacy-policy" />
       <Navigation />
       <PrivacyHero />
       <PolicyBody />

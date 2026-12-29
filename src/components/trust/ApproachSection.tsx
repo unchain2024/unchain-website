@@ -76,7 +76,7 @@ const ApproachSection = () => {
             return (
               <li key={card.id}>
                 <ScrollReveal delay={i * 0.08}>
-                  <div className="relative min-h-[279px] overflow-hidden rounded-2xl border border-hd-card-line bg-white p-4 sm:min-h-0 sm:pb-6 sm:pt-6 lg:min-h-[320px] lg:pb-0 lg:pt-[229px]">
+                  <div className="relative min-h-[279px] overflow-hidden rounded-2xl border border-hd-card-line bg-white p-4 sm:min-h-0 sm:pb-6 sm:pt-6 lg:min-h-[320px] lg:pb-6 lg:pt-[229px]">
                     {/* Top of the card in the export. The mobile export keeps every glyph
                         at its drawn size and centres it on the card's axis 28px below the
                         padding box; from `lg` each returns to its own measured offset. */}

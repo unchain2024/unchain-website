@@ -4,10 +4,8 @@ import { useLang } from "@/lib/language";
 import { business } from "./content";
 import { ChevronRight } from "./icons";
 import { NeuronLogo } from "./Logo";
-import { PulseLogo } from "@/components/business/art/PulseMarks";
 import neuronShot from "@/assets/home/business-neuron.webp";
 import advisorShot from "@/assets/home/business-advisor.webp";
-import pulseShot from "@/assets/business/pulse-shot.webp";
 
 /**
  * Business — `public/home/Section.svg` (1440x743).
@@ -15,10 +13,6 @@ import pulseShot from "@/assets/business/pulse-shot.webp";
  * A #F5F5F5 rounded panel inset 16px from the page edge, 100px of padding, then a
  * list of the businesses. The first row sits on a white card with the export's drop
  * shadow (dy 10, stdDeviation 10, black @4%); the rows after it are the resting state.
- * The export drew two rows. Only Neuron is listed now: the Advisor and Pulse rows are
- * archived (removed from `business.items` in content.ts), and their crops and the
- * Pulse lock-up branch below are kept so either can be restored by adding its item
- * back. Every row links to its own section of the business page.
  *
  * The thumbnails are cropped exactly as the SVG patterns crop them — the design
  * zooms past `cover`, so the scale/offset is reproduced with background-size and
@@ -40,11 +34,6 @@ const CROPS: Record<string, React.CSSProperties> = {
     backgroundImage: `url(${advisorShot})`,
     backgroundSize: "138.941% 134.695%",
     backgroundPosition: "62.25% 63.66%",
-  },
-  pulse: {
-    backgroundImage: `url(${pulseShot})`,
-    backgroundSize: "cover",
-    backgroundPosition: "center",
   },
 };
 
@@ -92,13 +81,6 @@ const BusinessSection = () => {
                         <div className="min-w-0 flex-1">
                           {item.id === "neuron" ? (
                             <NeuronLogo className="h-[24px] w-[87px] text-black sm:h-[31px] sm:w-[112px]" />
-                          ) : item.id === "pulse" ? (
-                            /* Full Pulse lock-up, sized so its wordmark matches the
-                               22/28px name it replaced. */
-                            <PulseLogo
-                              label={item.title}
-                              className="block h-[27px] w-[76.1px] sm:h-[34px] sm:w-[95.8px]"
-                            />
                           ) : (
                             <p className="text-[16px] font-semibold leading-none text-black sm:text-[20px] lg:text-[22px]">
                               {item.title}

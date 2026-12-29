@@ -29,7 +29,7 @@ export const nav = {
   en: {
     items: [
       { label: "About", href: "/about" },
-      { label: "Business", href: "/solutions" },
+      { label: "Solutions", href: "/solutions" },
       { label: "News", href: "/news" },
       { label: "Contact", href: "/contact" },
       { label: "Careers", href: "/career" },
@@ -63,19 +63,19 @@ export const about = {
     eyebrow: "ABOUT US",
     lines: [
       "可能性を、解き放つ。すべては、日本から。",
-      "私たちは、組織と人の可能性をAIで解き放つAI企業です。",
-      "日本から、産業そのものをAIネイティブへと変えていきます。",
+      "私たちは、現場に息づく知恵をAIでつなぎ、人と組織の可能性を解き放ちます。",
+      "一人ひとりの経験が、産業の未来を変えていく。そんな社会を、日本から。",
     ],
     cta: { label: "ミッション・ビジョンを読む", href: "/about" },
   },
   en: {
     eyebrow: "ABOUT US",
     lines: [
-      "Unlocking potential. All of it, starting from Japan.",
-      "We are an AI company that unlocks the potential of people and organisations.",
-      "From Japan, we are turning industry itself AI-native.",
+      "Unlocking potential, starting in Japan.",
+      "We use AI to bring together what people learn on the job so entire teams can draw on that experience.",
+      "We believe one person’s experience can shape the future of an industry.",
     ],
-    cta: { label: "Read our mission & vision", href: "/about" },
+    cta: { label: "Our mission and vision", href: "/about" },
   },
 } as const;
 
@@ -101,7 +101,7 @@ export const business = {
         id: "neuron",
         title: "Neuron",
         logo: true,
-        body: "NEURON is an AI that understands your organisation's context and turns decisions into assets.",
+        body: "Neuron helps teams understand how and why past decisions were made so they can apply those lessons to their work.",
         href: "/solutions#neuron",
       },
     ],
@@ -139,14 +139,14 @@ export const partners = {
 export const join = {
   ja: {
     eyebrow: "JOIN US",
-    headline: ["UNCHAIN THE", "WORLDを、ともに。"],
-    body: "それぞれの使命を解き放つ仲間を、私たちは探しています。",
+    headline: ["企業の知識を、", "AIが理解できる形に。"],
+    body: "一緒に取り組む仲間を募集しています。",
     cta: { label: "採用情報を見る", href: "/career" },
   },
   en: {
     eyebrow: "JOIN US",
-    headline: ["UNCHAIN THE", "WORLD, together."],
-    body: "We are looking for people ready to unlock their own mission.",
+    headline: ["Help AI understand", "how companies work."],
+    body: "Join our team and help people share what they know.",
     cta: { label: "See open roles", href: "/career" },
   },
 } as const;
@@ -156,13 +156,11 @@ export const cta = {
     headline: ["組織を解き放つ準備は、", "できていますか？"],
     body: "まずはお気軽に、現在の課題からお聞かせください。",
     primary: { label: "お問い合わせ", href: "/contact" },
-    secondary: { label: "資料をダウンロード", href: "/contact" },
   },
   en: {
-    headline: ["Ready to unlock", "your organisation?"],
-    body: "Start by telling us about the challenge you are facing today.",
+    headline: ["What could your team", "do with AI?"],
+    body: "Tell us about a challenge you’d like to solve.",
     primary: { label: "Contact us", href: "/contact" },
-    secondary: { label: "Download materials", href: "/contact" },
   },
 } as const;
 

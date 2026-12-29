@@ -1,4 +1,4 @@
-import { motion, useInView } from "framer-motion";
+import { motion, useInView, useReducedMotion } from "framer-motion";
 import { useRef, type ReactNode } from "react";
 
 interface ScrollRevealProps {
@@ -19,21 +19,24 @@ const ScrollReveal = ({
   delay = 0,
   y = 50,
   duration = 1,
-  amount = 0.3,
+  amount = 0,
   as = "div",
   style,
   ...rest
 }: ScrollRevealProps) => {
   const ref = useRef(null);
-  const inView = useInView(ref, { once: true, amount });
+  const reducedMotion = useReducedMotion();
+  // Content stays readable even if an observer never fires or a section is
+  // taller than the viewport. Start the entrance just before it scrolls in.
+  const inView = useInView(ref, { once: true, amount, margin: "160px 0px" });
 
   const Component = motion[as] as typeof motion.div;
 
   return (
     <Component
       ref={ref}
-      initial={{ opacity: 0, y }}
-      animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y }}
+      initial={false}
+      animate={inView && !reducedMotion ? { opacity: [0, 1], y: [y, 0] } : undefined}
       transition={{ duration, delay, ease: [0.25, 0.1, 0.25, 1] }}
       className={className}
       style={style}
